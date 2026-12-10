@@ -1,0 +1,16 @@
+# Environment files may contain local credentials.
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and build output.
+**/node_modules/
+frontend/dist/
+
+# Keep bundled demo assets; ignore images uploaded locally.
+backend/uploads/*
+!backend/uploads/demo-*.jpg
+
